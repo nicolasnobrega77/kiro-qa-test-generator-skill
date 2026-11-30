@@ -1,0 +1,4 @@
+ID,TITLE,DESCRIPTION,PRE CONDITIONS,FOLDER,OWNER,PRIORITY,STATUS,TYPE,STEP,DATA,EXPECTED RESULT
+CT-001,[FUNCTIONAL][REGRESSION] Validar filtro com período válido,Esse teste objetiva validar a consulta no período informado. Camada da pirâmide: ACEITAÇÃO/INTERFACE.,Usuário autorizado e pedidos existentes.,Filtros,QA Example,HIGH,DRAFT,FUNCTIONAL,1. Acessar a tela de consulta.,N/A,A tela apresenta os filtros disponíveis.
+CT-001,[FUNCTIONAL][REGRESSION] Validar filtro com período válido,Esse teste objetiva validar a consulta no período informado. Camada da pirâmide: ACEITAÇÃO/INTERFACE.,Usuário autorizado e pedidos existentes.,Filtros,QA Example,HIGH,DRAFT,FUNCTIONAL,2. Informar um período válido e aplicar.,Data inicial anterior à data final,A listagem contém somente pedidos dentro do período.
+
